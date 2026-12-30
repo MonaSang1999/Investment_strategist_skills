@@ -1,3 +1,0 @@
-akshare
-requests
-beautifulsoup4
