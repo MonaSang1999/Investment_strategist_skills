@@ -1,0 +1,143 @@
+# Copy to W/notes.txt and replace every <en> and <中文>. Keep every || and line.
+[sum.title]
+<en> | <中文>
+[sum.bottom_line]
+<en> | <中文>
+[sum.priority]
+<en> | <中文>
+[sum.narrative_change]
+<en> | <中文>
+[sum.confirm_diverge]
+<en> | <中文>
+[sum.decisions]
+<en> | <中文>
+[sum.developments]
+<en> | <中文> || <en> | <中文> || <en> | <中文> || <en> | <中文>
+<en> | <中文> || <en> | <中文> || <en> | <中文> || <en> | <中文>
+<en> | <中文> || <en> | <中文> || <en> | <中文> || <en> | <中文>
+<en> | <中文> || <en> | <中文> || <en> | <中文> || <en> | <中文>
+[macro.title]
+<en> | <中文>
+[macro.answers]
+<en> | <中文>
+<en> | <中文>
+<en> | <中文>
+<en> | <中文>
+<en> | <中文>
+[eq.title]
+<en> | <中文>
+[eq.take]
+<en> | <中文>
+[fx.title]
+<en> | <中文>
+[fx.currencies]
+<en> | <中文> || <en> | <中文>
+<en> | <中文> || <en> | <中文>
+<en> | <中文> || <en> | <中文>
+<en> | <中文> || <en> | <中文>
+[fx.cny_test]
+<en> | <中文> || <en> | <中文>
+<en> | <中文> || <en> | <中文>
+<en> | <中文> || <en> | <中文>
+<en> | <中文> || <en> | <中文>
+<en> | <中文> || <en> | <中文>
+[cmd.title]
+<en> | <中文>
+[cmd.text]
+<en> | <中文>
+[cross.title]
+<en> | <中文>
+[cross.regime]
+<en> | <中文>
+[cross.scorecard]
+<en> | <中文> || <en> | <中文> || <en> | <中文>
+<en> | <中文> || <en> | <中文> || <en> | <中文>
+<en> | <中文> || <en> | <中文> || <en> | <中文>
+<en> | <中文> || <en> | <中文> || <en> | <中文>
+[cross.chains]
+1 | y/p/n | <en> | <中文>
+1 | y/p/n | <en> | <中文>
+1 | y/p/n | <en> | <中文>
+1 | y/p/n | <en> | <中文>
+1 | y/p/n | <en> | <中文>
+2 | y/p/n | <en> | <中文>
+2 | y/p/n | <en> | <中文>
+2 | y/p/n | <en> | <中文>
+2 | y/p/n | <en> | <中文>
+3 | y/p/n | <en> | <中文>
+3 | y/p/n | <en> | <中文>
+3 | y/p/n | <en> | <中文>
+4 | y/p/n | <en> | <中文>
+4 | y/p/n | <en> | <中文>
+4 | y/p/n | <en> | <中文>
+4 | y/p/n | <en> | <中文>
+5 | y/p/n | <en> | <中文>
+5 | y/p/n | <en> | <中文>
+5 | y/p/n | <en> | <中文>
+5 | y/p/n | <en> | <中文>
+[cross.scenarios]
+<en> | <中文> || <en> | <中文>
+<en> | <中文> || <en> | <中文>
+<en> | <中文> || <en> | <中文>
+[cross.take]
+<en> | <中文>
+[cap.title]
+<en> | <中文>
+[cap.rows]
+<en> | <中文> || <en> | <中文>
+<en> | <中文> || <en> | <中文>
+<en> | <中文> || <en> | <中文>
+<en> | <中文> || <en> | <中文>
+<en> | <中文> || <en> | <中文>
+[risk.title]
+<en> | <中文>
+[risk.watch]
+<en> | <中文>
+[views.rows]
+<en> | <中文> || <en> | <中文> || <en> | <中文> || <en> | <中文>
+<en> | <中文> || <en> | <中文> || <en> | <中文> || <en> | <中文>
+<en> | <中文> || <en> | <中文> || <en> | <中文> || <en> | <中文>
+<en> | <中文> || <en> | <中文> || <en> | <中文> || <en> | <中文>
+<en> | <中文> || <en> | <中文> || <en> | <中文> || <en> | <中文>
+<en> | <中文> || <en> | <中文> || <en> | <中文> || <en> | <中文>
+[risk.calendar]
+<en> | <中文> || <en> | <中文> || <en> | <中文> || <en> | <中文> || <en> | <中文>
+<en> | <中文> || <en> | <中文> || <en> | <中文> || <en> | <中文> || <en> | <中文>
+<en> | <中文> || <en> | <中文> || <en> | <中文> || <en> | <中文> || <en> | <中文>
+<en> | <中文> || <en> | <中文> || <en> | <中文> || <en> | <中文> || <en> | <中文>
+<en> | <中文> || <en> | <中文> || <en> | <中文> || <en> | <中文> || <en> | <中文>
+<en> | <中文> || <en> | <中文> || <en> | <中文> || <en> | <中文> || <en> | <中文>
+<en> | <中文> || <en> | <中文> || <en> | <中文> || <en> | <中文> || <en> | <中文>
+<en> | <中文> || <en> | <中文> || <en> | <中文> || <en> | <中文> || <en> | <中文>
+<en> | <中文> || <en> | <中文> || <en> | <中文> || <en> | <中文> || <en> | <中文>
+[sources]
+<en> | <中文>
+[gaps]
+<en> | <中文>
+# [quotes]  key | value | previous | YYYY-MM-DD | source
+[fi.title]
+<en> | <中文>
+[fi.take]
+<en> | <中文>
+[eq.a_sentiment]
+<en> | <中文> || <en> | <中文> || <en> | <中文>
+<en> | <中文> || <en> | <中文> || <en> | <中文>
+<en> | <中文> || <en> | <中文> || <en> | <中文>
+[eq.us_sentiment]
+<en> | <中文> || <en> | <中文> || <en> | <中文>
+<en> | <中文> || <en> | <中文> || <en> | <中文>
+[eq.etf_flows]
+<en> | <中文> || <en> | <中文> || <en> | <中文>
+<en> | <中文> || <en> | <中文> || <en> | <中文>
+<en> | <中文> || <en> | <中文> || <en> | <中文>
+<en> | <中文> || <en> | <中文> || <en> | <中文>
+<en> | <中文> || <en> | <中文> || <en> | <中文>
+<en> | <中文> || <en> | <中文> || <en> | <中文>
+<en> | <中文> || <en> | <中文> || <en> | <中文>
+<en> | <中文> || <en> | <中文> || <en> | <中文>
+[eq.southbound]
+<en> | <中文>
+[eq.change]
+<en> | <中文>
+[eq.sources]
+<en> | <中文>

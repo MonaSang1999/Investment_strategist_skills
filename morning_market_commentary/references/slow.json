@@ -1,0 +1,84 @@
+{
+ "_note": "Verify after each central-bank meeting, update as_of, then reuse.",
+ "policy_rates": {
+  "as_of": "2026-12-18",
+  "source": "Central bank decisions; China 1Y LPR is a lending benchmark",
+  "rows": [
+   [
+    "Fed (upper)",
+    "美联储（上限）",
+    4.25
+   ],
+   [
+    "BoE",
+    "英国央行",
+    4.0
+   ],
+   [
+    "ECB deposit",
+    "欧央行存款利率",
+    2.75
+   ],
+   [
+    "China 1Y LPR",
+    "中国1年期LPR",
+    3.0
+   ],
+   [
+    "BoJ",
+    "日本央行",
+    1.5
+   ]
+  ]
+ },
+ "fed_projections": {
+  "as_of": "2026-12-09",
+  "source": "Federal Reserve SEP medians",
+  "prior_label": [
+   "September",
+   "9月"
+  ],
+  "latest_label": [
+   "December",
+   "12月"
+  ],
+  "rows": [
+   [
+    "GDP 2026",
+    "2026年GDP",
+    2.3,
+    2.9
+   ],
+   [
+    "GDP 2027",
+    "2027年GDP",
+    2.4,
+    2.5
+   ],
+   [
+    "Core PCE 2026",
+    "2026年核心PCE",
+    3.4,
+    3.3
+   ],
+   [
+    "Core PCE 2027",
+    "2027年核心PCE",
+    2.5,
+    2.7
+   ],
+   [
+    "Unemployment 2027",
+    "2027年失业率",
+    4.1,
+    4.2
+   ],
+   [
+    "Fed funds end-2027",
+    "2027年末利率",
+    4.1,
+    4.6
+   ]
+  ]
+ }
+}
